@@ -1,0 +1,328 @@
+{
+  "users": [
+    {
+      "id": "a075",
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "adminadmin",
+      "sLists": [
+        "031b",
+        "35da",
+        "8213"
+      ]
+    },
+    {
+      "id": "012e",
+      "name": "John Smith",
+      "email": "john.smith@example.com",
+      "password": "password123",
+      "sLists": [
+        "35da",
+        "9a27"
+      ]
+    },
+    {
+      "id": "b99b",
+      "name": "Emma Wilson",
+      "email": "emma.wilson@example.com",
+      "password": "password123",
+      "sLists": [
+        "8213"
+      ]
+    },
+    {
+      "id": "96ee",
+      "name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "password": "password123",
+      "sLists": [
+        "f002"
+      ]
+    },
+    {
+      "id": "e898",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "password": "password123",
+      "sLists": [
+        "031b",
+        "059f"
+      ]
+    },
+    {
+      "id": "1567",
+      "name": "David Lee",
+      "email": "david.lee@example.com",
+      "password": "password123",
+      "sLists": [
+        "9a27",
+        "f642"
+      ]
+    },
+    {
+      "id": "d83b",
+      "name": "Lisa Anderson",
+      "email": "lisa.anderson@example.com",
+      "password": "password123",
+      "sLists": [
+        "f002"
+      ]
+    },
+    {
+      "id": "5c8d",
+      "name": "James Martinez",
+      "email": "james.martinez@example.com",
+      "password": "password123",
+      "sLists": [
+        "059f",
+        "f642"
+      ]
+    },
+    {
+      "id": "65cf",
+      "name": "Maria Garcia",
+      "email": "maria.garcia@example.com",
+      "password": "password123",
+      "sLists": [
+        "35da"
+      ]
+    },
+    {
+      "id": "0875",
+      "name": "Robert Taylor",
+      "email": "robert.taylor@example.com",
+      "password": "password123",
+      "sLists": [
+        "8213",
+        "9a27"
+      ]
+    },
+    {
+      "id": "4af8",
+      "name": "Jennifer White",
+      "email": "jennifer.white@example.com",
+      "password": "password123",
+      "sLists": [
+        "f002",
+        "f642"
+      ]
+    }
+  ],
+  "lists": [
+    {
+      "name": "Groceries",
+      "ownerId": "a075",
+      "isArchived": false,
+      "members": [
+        "e898",
+        "1567",
+        "012e",
+        "b99b"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b592",
+          "name": "Milk",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b593",
+          "name": "Bread",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b594",
+          "name": "Eggs",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b595",
+          "name": "Cheese",
+          "isChecked": false
+        }
+      ],
+      "id": "031b"
+    },
+    {
+      "id": "35da",
+      "name": "Hardware Shopping",
+      "ownerId": "012e",
+      "members": [
+        "a075",
+        "65cf"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b596",
+          "name": "Processor",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b597",
+          "name": "RAM 16GB",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b598",
+          "name": "SSD 1TB",
+          "isChecked": false
+        }
+      ],
+      "isArchived": false
+    },
+    {
+      "name": "Weekend Trip",
+      "ownerId": "a075",
+      "isArchived": false,
+      "members": [
+        "b99b",
+        "0875"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b599",
+          "name": "Book hotel",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b59a",
+          "name": "Pack clothes",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b59b",
+          "name": "Check car",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b59c",
+          "name": "Buy snacks",
+          "isChecked": false
+        }
+      ],
+      "id": "8213"
+    },
+    {
+      "id": "9a27",
+      "name": "Home Improvement",
+      "ownerId": "012e",
+      "members": [
+        "1567",
+        "0875"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b59d",
+          "name": "Paint brushes",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b59e",
+          "name": "Wall paint - white",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b59f",
+          "name": "Screws",
+          "isChecked": false
+        }
+      ],
+      "isArchived": false
+    },
+    {
+      "id": "f002",
+      "name": "Birthday Party",
+      "ownerId": "96ee",
+      "members": [
+        "d83b",
+        "4af8"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b5a0",
+          "name": "Balloons",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a1",
+          "name": "Cake",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a2",
+          "name": "Candles",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a3",
+          "name": "Party hats",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a4",
+          "name": "Drinks",
+          "isChecked": false
+        }
+      ],
+      "isArchived": false
+    },
+    {
+      "id": "059f",
+      "name": "Office Supplies",
+      "ownerId": "e898",
+      "members": [
+        "5c8d"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b5a5",
+          "name": "Printer paper",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a6",
+          "name": "Pens",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a7",
+          "name": "Notebooks",
+          "isChecked": false
+        }
+      ],
+      "isArchived": false
+    },
+    {
+      "id": "f642",
+      "name": "Gym Equipment",
+      "ownerId": "1567",
+      "members": [
+        "5c8d",
+        "4af8"
+      ],
+      "items": [
+        {
+          "id": "692765e2cc5344bd4270b5a8",
+          "name": "Yoga mat",
+          "isChecked": true
+        },
+        {
+          "id": "692765e2cc5344bd4270b5a9",
+          "name": "Dumbbells 10kg",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b5aa",
+          "name": "Resistance bands",
+          "isChecked": false
+        },
+        {
+          "id": "692765e2cc5344bd4270b5ab",
+          "name": "Water bottle",
+          "isChecked": true
+        }
+      ],
+      "isArchived": false
+    }
+  ]
+}
